@@ -11,7 +11,7 @@ const {
   inspectVideo,
   prepareMp4File,
   sanitizeFilename,
-} = require('./lib/downloader');
+} = require('./downloader');
 
 const STALE_FILE_MS = 30 * 60 * 1000;
 const JOB_TTL_MS = 20 * 60 * 1000;
