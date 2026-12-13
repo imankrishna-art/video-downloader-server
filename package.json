@@ -1,0 +1,16 @@
+{
+  "name": "universal-video-downloader-server",
+  "version": "1.0.0",
+  "description": "Backend server for Universal Video Downloader (HLS/m3u8 merger + video extractor for Render free plan)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
